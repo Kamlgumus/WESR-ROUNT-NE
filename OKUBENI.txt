@@ -1,0 +1,8 @@
+GITHUB ILE APK + EXE (bilgisayara bir sey kurmana gerek yok)
+1) github.com'da yeni repo ac (Public olsun).
+2) Zip'i ac, ICINDEKI her seyi (pc, android, .github, OKUBENI.txt) repoya yukle
+   (Add file > Upload files). .github klasoru da yuklenmeli!
+3) Repo > Actions sekmesi > "Build APK ve EXE" > Run workflow.
+4) ~5-8 dk sonra bitince calismaya tikla, en altta Artifacts:
+   WesrRoutine-APK (tablete kur) ve WesrRoutine-EXE (bilgisayar). Zip olarak iner.
+Uygulama ilk acilista Claude hesabinla giris ister.
